@@ -3,7 +3,6 @@ wall3.de
 status.wall3.de
 onboarding.wall3.de
 doj.wall3.de
-justice.wall3.de
 doj-personal.wall3.de
 beweismittel.wall3.de
 informant.wall3.de

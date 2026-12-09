@@ -7,7 +7,6 @@
     { "name": "onboarding (Justizportal)", "url": "https://onboarding.wall3.de/", "texte": ["Justizportal", "Mit Discord anmelden"] },
     { "name": "onboarding /verify", "url": "https://onboarding.wall3.de/verify", "texte": ["Echtheit prüfen", "Arbeiten"], "element": "input" },
     { "name": "doj.wall3.de (Bürgerseite)", "url": "https://doj.wall3.de/", "texte": ["Department of Justice", "Anliegen einreichen", "Strafanzeige"] },
-    { "name": "justice", "url": "https://justice.wall3.de/", "texte": ["Justiz-Portal", "Mit Discord anmelden"] },
     { "name": "doj-personal", "url": "https://doj-personal.wall3.de/", "texte": ["Personalverwaltung", "Mit Discord anmelden"] },
     { "name": "beweismittel", "url": "https://beweismittel.wall3.de/", "texte": ["Beweismittelarchiv", "Mit Discord anmelden"] },
     { "name": "informant (FIB)", "url": "https://informant.wall3.de/", "texte": ["Informanten-Portal", "Mit Discord anmelden"] },

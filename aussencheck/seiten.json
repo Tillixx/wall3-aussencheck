@@ -21,7 +21,7 @@
     { "name": "usms", "url": "https://usms.wall3.de/", "texte": ["Marshals Service", "Mit Discord anmelden"] },
     { "name": "shisha", "url": "https://shisha.wall3.de/", "texte": ["Shishabar", "Getränke"], "serifErlaubt": true },
     { "name": "weazel", "url": "https://weazel.wall3.de/", "texte": ["Weazel News", "Reporter-Login"] },
-    { "name": "mail.reptilehub.de", "url": "https://mail.reptilehub.de/", "texte": ["Wall3 Mail", "Einloggen"], "element": "input[type=password]" },
+    { "name": "mail.reptilehub.de", "url": "https://mail.reptilehub.de/", "texte": ["Wall3 Mail", "Anmelden"], "element": "input[type=password]" },
     { "name": "reptilehub.de", "url": "https://reptilehub.de/", "texte": ["Willkommen zurück", "Anmelden"], "element": "input[type=password]" }
   ]
 }

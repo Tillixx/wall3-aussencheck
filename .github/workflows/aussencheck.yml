@@ -94,11 +94,22 @@ jobs:
             echo "| $host | $code | $tage Tage | $zeichen" >> "$GITHUB_STEP_SUMMARY"
             echo "$host: HTTP $code, Zertifikat $tage Tage - $zeichen"
           done < aussencheck/seiten.txt
-          gruss=$(timeout 15 bash -c "exec 3<>/dev/tcp/$SERVER_IP/25; read -t 10 -r z <&3; echo \"\$z\"" 2>/dev/null | tr -d '\r' || true)
-          # wie oben: ein Aussetzer zaehlt erst beim zweiten Versuch
-          if [[ "$gruss" != 220* ]]; then sleep 20; gruss=$(timeout 15 bash -c "exec 3<>/dev/tcp/$SERVER_IP/25; read -t 10 -r z <&3; echo \"\$z\"" 2>/dev/null | tr -d '\r' || true); fi
-          if [[ "$gruss" == 220* ]]; then echo "Mail Port 25: ok"; else echo "Mail Port 25: keine Begrüßung ($gruss)"; fehler=1; fi
-          echo "" >> "$GITHUB_STEP_SUMMARY"; echo "Mail Port 25: ${gruss:-keine Antwort}" >> "$GITHUB_STEP_SUMMARY"
+          # Mail: Begruessung auf Port 25; ein Aussetzer zaehlt erst beim zweiten Versuch.
+          # GitHub laesst Laeufe teils bei Amazon laufen (Region us-west-2/us-east-1), dort ist
+          # ausgehend Port 25 gesperrt -> 10 von 10 Laeufen faelschlich rot (16.12.2026). Deshalb
+          # Gegenprobe bei einem fremden Mailserver: geht auch der nicht, liegt es am Rechner hier,
+          # dann zaehlt die Begruessung auf Port 465 (TLS).
+          begruessung() { timeout 15 bash -c "exec 3<>/dev/tcp/$1/25; read -t 10 -r z <&3; echo \"\$z\"" 2>/dev/null | tr -d '\r' || true; }
+          begruessung_tls() { { sleep 5; echo QUIT; } | timeout 20 openssl s_client -quiet -connect "$1:465" -servername mail.reptilehub.de 2>/dev/null | head -1 | tr -d '\r' || true; }
+          mail="Mail Port 25"
+          gruss=$(begruessung "$SERVER_IP")
+          if [[ "$gruss" != 220* ]]; then sleep 20; gruss=$(begruessung "$SERVER_IP"); fi
+          if [[ "$gruss" != 220* ]] && [[ "$(begruessung gmail-smtp-in.l.google.com)" != 220* ]]; then
+            mail="Mail Port 465 (Port 25 ist auf diesem GitHub-Rechner gesperrt)"
+            gruss=$(begruessung_tls "$SERVER_IP")
+          fi
+          if [[ "$gruss" == 220* ]]; then echo "$mail: ok"; else echo "$mail: keine Begrüßung ($gruss)"; fehler=1; fi
+          echo "" >> "$GITHUB_STEP_SUMMARY"; echo "$mail: ${gruss:-keine Antwort}" >> "$GITHUB_STEP_SUMMARY"
           exit $fehler
       - name: Durchklick (Ergebnis)
         if: always()

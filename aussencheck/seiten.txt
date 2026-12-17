@@ -9,7 +9,6 @@ informant.wall3.de
 scpd.wall3.de
 informant.scpd.wall3.de
 haftrechner.wall3.de
-scadmin.wall3.de
 fv.wall3.de
 scba.wall3.de
 scsd.wall3.de

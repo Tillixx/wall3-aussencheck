@@ -14,7 +14,6 @@
     { "name": "scpd-informant", "url": "https://scpd-informant.wall3.de/", "texte": ["Informanten-Portal", "Vertrauliche Quellenführung"] },
     { "name": "informant.scpd (alte Adresse)", "url": "https://informant.scpd.wall3.de/", "texte": ["Informanten-Portal"] },
     { "name": "haftrechner", "url": "https://haftrechner.wall3.de/", "texte": ["Haftrechner", "Mit Discord anmelden"] },
-    { "name": "scadmin", "url": "https://scadmin.wall3.de/", "texte": ["SC-Admin", "Mit Discord anmelden"] },
     { "name": "fv (Punktesystem)", "url": "https://fv.wall3.de/", "texte": ["Punkte verdienen", "Login"] },
     { "name": "scba (Anwaltsregister)", "url": "https://scba.wall3.de/", "texte": ["Anwaltsregister", "Anmelden"] },
     { "name": "scsd", "url": "https://scsd.wall3.de/", "texte": ["Sheriff", "Mit Discord anmelden"] },

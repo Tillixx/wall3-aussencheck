@@ -14,7 +14,6 @@
     { "name": "scba (Anwaltsregister)", "url": "https://scba.wall3.de/", "texte": ["Anwaltsregister", "Anmelden"] },
     { "name": "scsd", "url": "https://scsd.wall3.de/", "texte": ["Sheriff", "Mit Discord anmelden"] },
     { "name": "usms", "url": "https://usms.wall3.de/", "texte": ["Marshals Service", "Mit Discord anmelden"] },
-    { "name": "weazel", "url": "https://weazel.wall3.de/", "texte": ["Weazel News", "Reporter-Login"] },
     { "name": "mail.reptilehub.de", "url": "https://mail.reptilehub.de/", "texte": ["Wall3 Mail", "Anmelden"], "element": "input[type=password]" },
     { "name": "reptilehub.de", "url": "https://reptilehub.de/", "texte": ["Willkommen zurück", "Anmelden"], "element": "input[type=password]" }
   ]

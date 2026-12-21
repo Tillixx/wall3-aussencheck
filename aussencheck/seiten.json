@@ -5,8 +5,6 @@
     { "name": "status (Login)", "url": "https://status.wall3.de/dashboard", "texte": ["Anmelden"], "element": "input[type=password]" },
     { "name": "status (DOJ-Statusseite)", "url": "https://status.wall3.de/status/doj", "texte": ["Department of Justice", "Haftrechner"] },
     { "name": "haftrechner", "url": "https://haftrechner.wall3.de/", "texte": ["Haftrechner", "Mit Discord anmelden"] },
-    { "name": "scsd", "url": "https://scsd.wall3.de/", "texte": ["Sheriff", "Mit Discord anmelden"] },
-    { "name": "usms", "url": "https://usms.wall3.de/", "texte": ["Marshals Service", "Mit Discord anmelden"] },
     { "name": "mail.reptilehub.de", "url": "https://mail.reptilehub.de/", "texte": ["Wall3 Mail", "Anmelden"], "element": "input[type=password]" },
     { "name": "reptilehub.de", "url": "https://reptilehub.de/", "texte": ["Willkommen zurück", "Anmelden"], "element": "input[type=password]" }
   ]

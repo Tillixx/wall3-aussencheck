@@ -3,9 +3,6 @@
   "ablaeufe": [
     { "name": "auth.wall3.de: Health", "art": "health", "url": "https://auth.wall3.de/api/health" },
     { "name": "auth.wall3.de: Verwaltung ohne Anmeldung gesperrt", "art": "geschuetzt", "url": "https://auth.wall3.de/verwaltung" },
-    { "name": "informant: Health", "art": "health", "url": "https://informant.wall3.de/api/health" },
-    { "name": "informant: Discord-Login startet", "art": "discordLogin", "url": "https://informant.wall3.de/informant/login" },
-    { "name": "informant: Wall3-Login → auth.wall3.de", "art": "wall3Login", "url": "https://informant.wall3.de/informant/login?wall3=1", "client": "informant" },
     { "name": "scsd: Health", "art": "health", "url": "https://scsd.wall3.de/api/health" },
     { "name": "scsd: /dashboard ohne Anmeldung → Login", "art": "geschuetzt", "url": "https://scsd.wall3.de/dashboard" },
     { "name": "scsd: Discord-Login startet", "art": "discordLogin", "url": "https://scsd.wall3.de/login" },
